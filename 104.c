@@ -15,3 +15,5 @@ int main(void) {
     printf("%lld\n", x * x == total ? x : -1LL);
     return 0;
 }
+
+// day 54 (2026-10-20T09:42:31)
