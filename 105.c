@@ -24,3 +24,5 @@ int main(void) {
     printf("%d\n", count > n / 2 ? candidate : -1);
     return 0;
 }
+
+// day 55 (2026-10-21T09:47:26)
